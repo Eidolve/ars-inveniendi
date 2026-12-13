@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ars-inveniendi",
+  "version": "1.0.0",
+  "description": "A research method for people and agents. Choose decisive experiments, schedule parallel work and compare what changed.",
+  "author": {
+    "name": "Shuxing Yang"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Eidolve/ars-inveniendi"
+}

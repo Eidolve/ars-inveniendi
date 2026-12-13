@@ -1,0 +1,18 @@
+{
+  "name": "ars-inveniendi",
+  "version": "1.0.0",
+  "description": "A research method for people and agents. Choose decisive experiments, schedule parallel work and compare what changed.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eidolve/ars-inveniendi.git"
+  },
+  "bin": {
+    "ars": "skills/ars-inveniendi/scripts/ars.mjs",
+    "ars-mcp": "mcp.mjs"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "eidolve",
+  "owner": {
+    "name": "Shuxing Yang"
+  },
+  "plugins": [
+    {
+      "name": "ars-inveniendi",
+      "source": "./",
+      "description": "A research method for people and agents. Choose decisive experiments, schedule parallel work and compare what changed."
+    }
+  ]
+}

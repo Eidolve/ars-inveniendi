@@ -1,0 +1,12 @@
+{
+  "metrics": {
+    "ms": { "goal": "min", "tolerance": 0.25 },
+    "quality": { "goal": "max", "tolerance": 0.01 }
+  },
+  "pairs": [
+    { "family": "stream", "item": "short", "metric": "ms", "reference": 12, "incumbent": 10, "candidate": 8 },
+    { "family": "stream", "item": "long", "metric": "ms", "reference": 20, "incumbent": 15, "candidate": 17 },
+    { "family": "stream", "item": "short", "metric": "quality", "incumbent": 0.98, "candidate": 0.95 },
+    { "family": "burst", "item": "cold", "metric": "ms", "incumbent": [10,11,10], "candidate": [9,12,9] }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "actions": {
+    "queue": "batch submissions",
+    "copy": "reuse buffers",
+    "drift": "interleave controls",
+    "contention": "isolate workers"
+  },
+  "probes": [
+    {
+      "name": "replay without device work",
+      "cost": 1,
+      "predictions": { "queue": "persists", "copy": "persists", "drift": "vanishes", "contention": "vanishes" }
+    },
+    {
+      "name": "hold bytes fixed and vary submission count",
+      "cost": 2,
+      "predictions": { "queue": "changes", "copy": "steady", "drift": ["changes", "steady"], "contention": ["changes", "steady"] }
+    },
+    {
+      "name": "repeat on an exclusive device",
+      "cost": 2,
+      "predictions": { "queue": ["persists", "vanishes"], "copy": ["persists", "vanishes"], "drift": "persists", "contention": "vanishes" }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ars Inveniendi"
+  short_description: "Find decisive experiments and scale what transfers"
+  default_prompt: "Use $ars-inveniendi to find the decision behind this problem, run the most informative comparison, and use the result to choose what to scale."

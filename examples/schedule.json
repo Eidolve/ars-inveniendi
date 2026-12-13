@@ -1,0 +1,11 @@
+{
+  "capacity": { "cpu": 8, "device": 1, "editor": 1 },
+  "jobs": [
+    { "name": "derive scaling law", "duration": 4, "needs": { "cpu": 2 } },
+    { "name": "prepare inputs", "duration": 2, "needs": { "cpu": 6 } },
+    { "name": "exclusive run", "duration": 5, "needs": { "cpu": 4, "device": 1 }, "after": ["prepare inputs"] },
+    { "name": "matched control", "duration": 5, "needs": { "cpu": 4, "device": 1 }, "after": ["prepare inputs"] },
+    { "name": "fit model", "duration": 2, "needs": { "cpu": 4 }, "after": ["derive scaling law", "exclusive run", "matched control"] },
+    { "name": "integrate", "duration": 1, "needs": { "editor": 1 }, "after": ["fit model"] }
+  ]
+}
